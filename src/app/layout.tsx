@@ -20,7 +20,14 @@ export const metadata: Metadata = {
     template: "%s · Klosanow",
   },
   description,
-  icons: "/klosanow-logo.jpg",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/favicon-32.png", type: "image/png", sizes: "32x32" },
+      { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
   openGraph: {
     title: "Klosanow — Seamless online teaching and learning",
     description,

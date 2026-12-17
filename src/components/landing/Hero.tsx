@@ -6,12 +6,6 @@ import { PlayCircle } from "lucide-react";
 import { heroImg } from "@/assets";
 import { JoinWaitlistButton } from "../ui/JoinWaitlistButton";
 
-const stats = [
-  { value: "500+", label: "Tutors" },
-  { value: "2,000+", label: "Learners" },
-  { value: "Free", label: "To start" },
-];
-
 export const Hero: React.FC = () => (
   <section className="relative isolate overflow-hidden">
     {/* Soft brand glow + grid backdrop */}
@@ -56,16 +50,6 @@ export const Hero: React.FC = () => (
             See how it works
           </a>
         </div>
-
-        <dl className="mt-12 grid max-w-md grid-cols-3 divide-x divide-ink-200 rounded-2xl bg-white/70 py-4 ring-1 ring-ink-100 backdrop-blur">
-          {stats.map(({ value, label }) => (
-            <div key={label} className="px-4 text-center sm:px-6">
-              <dt className="sr-only">{label}</dt>
-              <dd className="text-2xl font-extrabold text-ink-900">{value}</dd>
-              <dd className="mt-0.5 text-xs font-medium text-ink-500">{label}</dd>
-            </div>
-          ))}
-        </dl>
       </motion.div>
 
       <motion.div
